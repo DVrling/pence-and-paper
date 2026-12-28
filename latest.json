@@ -1,0 +1,11 @@
+{
+  "code": 12,
+  "name": "1.4.2",
+  "file": "PenceAndPaper-1.4.2.apk",
+  "sha256": "858351d418ad605d26f54f83e71120e1ff13c9d3732f57319cb74bdf4571bb7a",
+  "size": 682490,
+  "notes": [
+    "Updating is clearer: it tells you before the app closes, and says so when it is done",
+    "After Android asks for permission, the update carries on by itself"
+  ]
+}
