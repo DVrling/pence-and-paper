@@ -1,16 +1,13 @@
 {
-  "code": 20,
-  "name": "1.7",
-  "file": "PenceAndPaper-1.7.apk",
-  "sha256": "8957ea07bc9548901592a0cec230ef609f3f3a92badf333d9020a9475d9afcc9",
-  "size": 764753,
+  "code": 21,
+  "name": "1.7.1",
+  "file": "PenceAndPaper-1.7.1.apk",
+  "sha256": "bdd17da65de788ad8ee28a7e761499d76fb680c0305ce5e48a60659f3e5c9ce2",
+  "size": 789512,
   "notes": [
-    "Coming back to the app: no gray screen, no intro again, and undo and redo are kept",
-    "Frame and smooth animation are separate now, with a cursor you can drag and things you can tap to select",
-    "Layers show when they have more frames. Swipe left to go through them, swipe right to close the layer bar",
-    "Blueprint: hold a point to move it, show all points, smaller buttons",
-    "Fill can ignore layers of other modes",
-    "New font, rounder color squares and clearer icons",
-    "The app really closes when it updates"
+    "Updating is one tap: the animation, then Android's own box, then the app closes",
+    "Swipe a layer with frames to the left and its film rolls out: scroll it and tap a drawing",
+    "Layers with frames are the same size as the others again",
+    "New, thinner font"
   ]
 }
