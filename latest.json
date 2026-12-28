@@ -1,13 +1,16 @@
 {
-  "code": 19,
-  "name": "1.6.1",
-  "file": "PenceAndPaper-1.6.1.apk",
-  "sha256": "55862575523ba3f96dc285c6cccb9b7e0833b469e56210c88512b38e0e91d2bf",
-  "size": 711226,
+  "code": 20,
+  "name": "1.7",
+  "file": "PenceAndPaper-1.7.apk",
+  "sha256": "8957ea07bc9548901592a0cec230ef609f3f3a92badf333d9020a9475d9afcc9",
+  "size": 764753,
   "notes": [
-    "If Android doesn't finish an update, the app now says so and lets you keep drawing",
-    "Trying again then shows Android's own box, so you can see what it waits for",
-    "New Update Log in the menu",
-    "Includes the penny intro from 1.6"
+    "Coming back to the app: no gray screen, no intro again, and undo and redo are kept",
+    "Frame and smooth animation are separate now, with a cursor you can drag and things you can tap to select",
+    "Layers show when they have more frames. Swipe left to go through them, swipe right to close the layer bar",
+    "Blueprint: hold a point to move it, show all points, smaller buttons",
+    "Fill can ignore layers of other modes",
+    "New font, rounder color squares and clearer icons",
+    "The app really closes when it updates"
   ]
 }
