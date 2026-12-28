@@ -1,13 +1,10 @@
 {
-  "code": 13,
-  "name": "1.5",
-  "file": "PenceAndPaper-1.5.apk",
-  "sha256": "8bb5d8bd6b29989be91e7aaa02fc9b19185c02c592f69fce9e01844c46728367",
+  "code": 14,
+  "name": "1.5.1",
+  "file": "PenceAndPaper-1.5.1.apk",
+  "sha256": "a81265046203f64c03779681c057ee00350ba6ab82c9fd550798a08908d62ddf",
   "size": 707130,
   "notes": [
-    "A loading screen while the app updates: a hand draws a penny, it flips until the update is in, and a snap closes the app",
-    "Nothing can be touched while it updates, so the app no longer closes while you draw",
-    "Newer phones no longer ask you to confirm each update from this app",
-    "New in the menu: Test Loading Screen"
+    "A tiny update to try out the new loading screen. Nothing else changed"
   ]
 }
