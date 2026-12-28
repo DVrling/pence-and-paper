@@ -1,10 +1,10 @@
 {
-  "code": 16,
-  "name": "1.5.3",
-  "file": "PenceAndPaper-1.5.3.apk",
-  "sha256": "382d10f8b64f5ce00a9f483c77de831397e885c8f7a6508b058036ed98dabf60",
+  "code": 17,
+  "name": "1.5.4",
+  "file": "PenceAndPaper-1.5.4.apk",
+  "sha256": "769ba8eb699934ebc16dcccd5542603a656e8c412eb8539bcfc9caa8689254eb",
   "size": 707130,
   "notes": [
-    "A tiny update to test the new closing at the snap"
+    "Opening the app again too early shows a still screen instead of playing the animation again"
   ]
 }
