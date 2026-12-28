@@ -1,10 +1,11 @@
 {
-  "code": 17,
-  "name": "1.5.4",
-  "file": "PenceAndPaper-1.5.4.apk",
-  "sha256": "769ba8eb699934ebc16dcccd5542603a656e8c412eb8539bcfc9caa8689254eb",
+  "code": 18,
+  "name": "1.6",
+  "file": "PenceAndPaper-1.6.apk",
+  "sha256": "e42579cc3c03cad2e197e396d9f2f45413d2f8970b267850dc5b95be3535851c",
   "size": 707130,
   "notes": [
-    "Opening the app again too early shows a still screen instead of playing the animation again"
+    "The penny now plays when the app opens, with a new line under it each time",
+    "Tap to skip it, or turn it off in the menu under Penny Animation"
   ]
 }
