@@ -1,12 +1,12 @@
 {
-  "code": 27,
-  "name": "2.1",
-  "file": "PenceAndPaper-2.1.apk",
-  "sha256": "5b8b09a6da655ddf6bddc824a924611dec3bf7abcb609abefa0d7550ea022daa",
-  "size": 851146,
+  "code": 28,
+  "name": "2.2",
+  "file": "PenceAndPaper-2.2.apk",
+  "sha256": "4a4422116934c66ad2486e318a6452de7b0f2d45799158c7147241a5fc88dff5",
+  "size": 859403,
   "notes": [
-    "Layer folders: hold a layer, tap others, then Put in New Folder. Fade, hide, move or add effects to the whole folder",
-    "Folders for your drawings in My Drawings",
-    "Effects: new Shadow and Texture icons, and the three-dot menus close when you press them again"
+    "New Pixel mode: draw pixel art over the whole drawing, or on a small canvas you can move and resize",
+    "All your brushes work in pixels, with a grid, fill, dither and saving as a small PNG",
+    "Pixel layers also work in Frame Animation, Effects and folders"
   ]
 }

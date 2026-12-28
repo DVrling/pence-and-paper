@@ -2,6 +2,6 @@
 
 A drawing app for Android 10 and up.
 
-[Download version 2.1](PenceAndPaper-2.1.apk)
+[Download version 2.2](PenceAndPaper-2.2.apk)
 
 The app checks `latest.json` on this page to find updates.
