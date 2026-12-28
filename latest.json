@@ -1,10 +1,12 @@
 {
-  "code": 14,
-  "name": "1.5.1",
-  "file": "PenceAndPaper-1.5.1.apk",
-  "sha256": "a81265046203f64c03779681c057ee00350ba6ab82c9fd550798a08908d62ddf",
+  "code": 15,
+  "name": "1.5.2",
+  "file": "PenceAndPaper-1.5.2.apk",
+  "sha256": "2fd6a58503931c13317fa95a41fba76c1507a8056934551a5424973791e47167",
   "size": 707130,
   "notes": [
-    "A tiny update to try out the new loading screen. Nothing else changed"
+    "The app now closes right at the snap instead of sitting on a black screen",
+    "Opening it again too early can't disturb the update",
+    "New updates show up within about a minute"
   ]
 }
