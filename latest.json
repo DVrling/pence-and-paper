@@ -1,11 +1,13 @@
 {
-  "code": 12,
-  "name": "1.4.2",
-  "file": "PenceAndPaper-1.4.2.apk",
-  "sha256": "858351d418ad605d26f54f83e71120e1ff13c9d3732f57319cb74bdf4571bb7a",
-  "size": 682490,
+  "code": 13,
+  "name": "1.5",
+  "file": "PenceAndPaper-1.5.apk",
+  "sha256": "8bb5d8bd6b29989be91e7aaa02fc9b19185c02c592f69fce9e01844c46728367",
+  "size": 707130,
   "notes": [
-    "Updating is clearer: it tells you before the app closes, and says so when it is done",
-    "After Android asks for permission, the update carries on by itself"
+    "A loading screen while the app updates: a hand draws a penny, it flips until the update is in, and a snap closes the app",
+    "Nothing can be touched while it updates, so the app no longer closes while you draw",
+    "Newer phones no longer ask you to confirm each update from this app",
+    "New in the menu: Test Loading Screen"
   ]
 }
