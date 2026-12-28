@@ -1,14 +1,15 @@
 {
-  "code": 23,
-  "name": "1.9",
-  "file": "PenceAndPaper-1.9.apk",
-  "sha256": "3d1ab63245b4526bd25b15b8140d38a4b7638fefa391110859e0b6bf2d8b5bd2",
-  "size": 801800,
+  "code": 24,
+  "name": "1.9.1",
+  "file": "PenceAndPaper-1.9.1.apk",
+  "sha256": "d233f8012afa5f718e28935c6f46d1c7aeef2d34415f71f06b92244f367fc291",
+  "size": 805896,
   "notes": [
-    "Selecting is much smoother",
-    "A small menu over a selection: copy, cut, deselect",
-    "Hold a selection to move it",
-    "Selecting starts with the lasso, and the icon shows which kind is on",
-    "Film: the layer itself slides out to the far left, the open drawing is the big one"
+    "Panning and zooming are much smoother",
+    "Hold the selection menu to move it. The next selection has it back in its usual place",
+    "Aware Eraser: draw around things right away, or switch to Brush",
+    "Selecting: a cleaner bottom bar, the rest is behind the dots",
+    "The film comes out only part of the way",
+    "New lasso and Move icons"
   ]
 }
