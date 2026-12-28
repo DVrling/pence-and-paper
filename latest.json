@@ -1,13 +1,15 @@
 {
-  "code": 21,
-  "name": "1.7.1",
-  "file": "PenceAndPaper-1.7.1.apk",
-  "sha256": "bdd17da65de788ad8ee28a7e761499d76fb680c0305ce5e48a60659f3e5c9ce2",
-  "size": 789512,
+  "code": 22,
+  "name": "1.8",
+  "file": "PenceAndPaper-1.8.apk",
+  "sha256": "de5c8a48d94e8cff410d787d44a7e210d848b75d3e3a88c3bc02660cb2d1ea51",
+  "size": 797704,
   "notes": [
-    "Updating is one tap: the animation, then Android's own box, then the app closes",
-    "Swipe a layer with frames to the left and its film rolls out: scroll it and tap a drawing",
-    "Layers with frames are the same size as the others again",
-    "New, thinner font"
+    "Slide a layer left: its photo goes to the left, the rest follow on the right",
+    "New Move tool with turning, mirror, nudge and align buttons",
+    "Duplicate and mirror built into Transform",
+    "Aware Eraser: fills with the background around it",
+    "Hold a layer and let go to select several",
+    "Tap the color you are on to change it"
   ]
 }
