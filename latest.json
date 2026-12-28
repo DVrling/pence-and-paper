@@ -1,13 +1,12 @@
 {
-  "code": 26,
-  "name": "2.0",
-  "file": "PenceAndPaper-2.0.apk",
-  "sha256": "3b63595b40791ab2969641188703cf441d10cabda8117b6190e367eb3c8c42b0",
-  "size": 842954,
+  "code": 27,
+  "name": "2.1",
+  "file": "PenceAndPaper-2.1.apk",
+  "sha256": "5b8b09a6da655ddf6bddc824a924611dec3bf7abcb609abefa0d7550ea022daa",
+  "size": 851146,
   "notes": [
-    "New: Effects mode. Lights, shadows, colors, blurs, textures, warps and particles on any layer",
-    "Every effect can be changed, hidden or removed later. Your drawing is never touched",
-    "Each effect can work on a part only: draw around it, paint it on or wipe it off",
-    "For animations: an effect on every frame or on one"
+    "Layer folders: hold a layer, tap others, then Put in New Folder. Fade, hide, move or add effects to the whole folder",
+    "Folders for your drawings in My Drawings",
+    "Effects: new Shadow and Texture icons, and the three-dot menus close when you press them again"
   ]
 }
