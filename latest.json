@@ -1,11 +1,13 @@
 {
-  "code": 18,
-  "name": "1.6",
-  "file": "PenceAndPaper-1.6.apk",
-  "sha256": "e42579cc3c03cad2e197e396d9f2f45413d2f8970b267850dc5b95be3535851c",
-  "size": 707130,
+  "code": 19,
+  "name": "1.6.1",
+  "file": "PenceAndPaper-1.6.1.apk",
+  "sha256": "55862575523ba3f96dc285c6cccb9b7e0833b469e56210c88512b38e0e91d2bf",
+  "size": 711226,
   "notes": [
-    "The penny now plays when the app opens, with a new line under it each time",
-    "Tap to skip it, or turn it off in the menu under Penny Animation"
+    "If Android doesn't finish an update, the app now says so and lets you keep drawing",
+    "Trying again then shows Android's own box, so you can see what it waits for",
+    "New Update Log in the menu",
+    "Includes the penny intro from 1.6"
   ]
 }
