@@ -1,15 +1,14 @@
 {
-  "code": 22,
-  "name": "1.8",
-  "file": "PenceAndPaper-1.8.apk",
-  "sha256": "de5c8a48d94e8cff410d787d44a7e210d848b75d3e3a88c3bc02660cb2d1ea51",
-  "size": 797704,
+  "code": 23,
+  "name": "1.9",
+  "file": "PenceAndPaper-1.9.apk",
+  "sha256": "3d1ab63245b4526bd25b15b8140d38a4b7638fefa391110859e0b6bf2d8b5bd2",
+  "size": 801800,
   "notes": [
-    "Slide a layer left: its photo goes to the left, the rest follow on the right",
-    "New Move tool with turning, mirror, nudge and align buttons",
-    "Duplicate and mirror built into Transform",
-    "Aware Eraser: fills with the background around it",
-    "Hold a layer and let go to select several",
-    "Tap the color you are on to change it"
+    "Selecting is much smoother",
+    "A small menu over a selection: copy, cut, deselect",
+    "Hold a selection to move it",
+    "Selecting starts with the lasso, and the icon shows which kind is on",
+    "Film: the layer itself slides out to the far left, the open drawing is the big one"
   ]
 }
