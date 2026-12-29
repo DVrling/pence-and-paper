@@ -1,16 +1,18 @@
 {
-  "code": 39,
-  "name": "2.5.0",
-  "file": "PenceAndPaper-2.5.0.apk",
-  "sha256": "be14325d6632ab5144f8f87f51a86c795b5a24473c44f23c8242b1c66a27486e",
-  "size": 953870,
+  "code": 40,
+  "name": "2.6.0",
+  "file": "PenceAndPaper-2.6.0.apk",
+  "sha256": "3d0c2f86ec7eff78f0cc649ac5598d3cbb052d195a0af245f4b1ae0b8fbe76bb",
+  "size": 970319,
   "notes": [
-    "New mode: Cleaning. Nothing changes on your layer until you press Apply",
-    "Background: removes it by itself, by the color you tap, from a green or blue screen, or the paper behind a drawing. Rub with Keep or Remove to correct it",
-    "Tidy: loose pieces, little holes, faint pixels, rough edges and dust",
-    "Shape: Roundify and nine others clean a cut-out up to a shape and fill in what is missing",
-    "Enhance: sharpness, noise, clarity, light and color",
-    "Size: make one image or the whole canvas bigger or smaller, for photos or for pixel art",
-    "Lower: make a picture worse on purpose, like an old phone or an old game"
+    "Rig Animation: the left side is back how it was, and the bar and its menu are tidy",
+    "Asset sheet: characters and objects wait on it until you drag them onto the canvas. Drag them back to take them off stage",
+    "Hide to Next on any key, and a sign in front of every name shows if it is on or off stage",
+    "Every bone opens into Transform, Rotation, Scale and Opacity with their own keys",
+    "Custom speed with a curve you can bend",
+    "Stretch the timeline with Alt and the wheel or two fingers, and pull it taller or smaller",
+    "Select several bones by drawing around them or tapping them",
+    "On a phone the screen turns sideways for Rig Animation",
+    "New icon for Rig Animation"
   ]
 }
