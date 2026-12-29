@@ -1,18 +1,19 @@
 {
-  "code": 40,
-  "name": "2.6.0",
-  "file": "PenceAndPaper-2.6.0.apk",
-  "sha256": "3d0c2f86ec7eff78f0cc649ac5598d3cbb052d195a0af245f4b1ae0b8fbe76bb",
+  "code": 41,
+  "name": "2.7.0",
+  "file": "PenceAndPaper-2.7.0.apk",
+  "sha256": "cf023cb42d44d4693df322e46f86a0ac21219a95ec251fc622601e49d7168d1a",
   "size": 970319,
   "notes": [
-    "Rig Animation: the left side is back how it was, and the bar and its menu are tidy",
-    "Asset sheet: characters and objects wait on it until you drag them onto the canvas. Drag them back to take them off stage",
-    "Hide to Next on any key, and a sign in front of every name shows if it is on or off stage",
-    "Every bone opens into Transform, Rotation, Scale and Opacity with their own keys",
-    "Custom speed with a curve you can bend",
-    "Stretch the timeline with Alt and the wheel or two fingers, and pull it taller or smaller",
-    "Select several bones by drawing around them or tapping them",
-    "On a phone the screen turns sideways for Rig Animation",
+    "Rig Animation is only bones now: no start screen and no separate object mode",
+    "A bone you draw by itself stays by itself. Start on a dot to build onto a bone. It also takes the drawing under it along",
+    "The bar is on the left where the sliders are, and the timeline can lie over it",
+    "The asset sheet has its button under the timeline on the right, and a size setting in the animation settings",
+    "Lights show what is on stage",
+    "Hide a layer and its bones go too. On the asset sheet it is gray with an eye to bring it back",
+    "The speed curve menu is rebuilt: handles are easy to grab and the ball runs the whole way",
+    "Sideways is only a suggestion now, and Controls has a setting for horizontal: follow the phone, never or always",
+    "Menus no longer get cut off when the phone is sideways",
     "New icon for Rig Animation"
   ]
 }
