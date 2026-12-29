@@ -1,17 +1,18 @@
 {
-  "code": 34,
-  "name": "2.3.5",
-  "file": "PenceAndPaper-2.3.5.apk",
-  "sha256": "852ccd6e9dd784e76888700be29a9c01c4916bc5f71d96b87ec6de20a0dcc2cc",
-  "size": 896394,
+  "code": 35,
+  "name": "2.3.6",
+  "file": "PenceAndPaper-2.3.6.apk",
+  "sha256": "066d95f0271424978ec9311d3cac74d54916aca6a0a23d524ec49e60018992a4",
+  "size": 904586,
   "notes": [
-    "Move every frame at once: All Frames, in the bar of Move and Transform",
-    "Select several layers in Frame and Smooth Animation: hold one, then tap more",
-    "Drag layers up and down in the timeline, or into the red bin",
-    "Rigging can open the layer list",
-    "Brush options show their default, and one tap brings it back",
-    "Clearer New Drawing, Duplicate to Next and Hold buttons",
-    "Duplicating keeps the Move tool",
-    "Ctrl+D duplicates, Ctrl+Shift+D deselects"
+    "Blank frames: tap any empty spot in the frame timeline, even past the end, and draw, paste or drag a drawing there",
+    "A layer now ends after its last drawing. Stay to the End in its menu keeps it showing",
+    "Copy and paste for drawings on the timeline: one, or all on a layer",
+    "Copy and paste with the Move and Transform tools",
+    "Save Now in the menu",
+    "On PC: bars, lists and menus scroll with the mouse wheel or by dragging",
+    "On PC: right click opens the app's own menus",
+    "Space plays and pauses, and keys no longer light up buttons",
+    "Fixed: menus could run off the bottom of the screen or close by themselves"
   ]
 }
