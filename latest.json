@@ -1,12 +1,13 @@
 {
-  "code": 28,
-  "name": "2.2",
-  "file": "PenceAndPaper-2.2.apk",
-  "sha256": "4a4422116934c66ad2486e318a6452de7b0f2d45799158c7147241a5fc88dff5",
-  "size": 859403,
+  "code": 29,
+  "name": "2.3",
+  "file": "PenceAndPaper-2.3.apk",
+  "sha256": "4b2b5042ef122016b0531adff86ad1112b552c8d1fef2bcc0f1804fd5433be8a",
+  "size": 888202,
   "notes": [
-    "New Pixel mode: draw pixel art over the whole drawing, or on a small canvas you can move and resize",
-    "All your brushes work in pixels, with a grid, fill, dither and saving as a small PNG",
-    "Pixel layers also work in Frame Animation, Effects and folders"
+    "New Rigging mode: put bones in your drawing and animate it with keys on a timeline",
+    "Ready-made skeletons and movements like walking, waving and jumping",
+    "Parts of a drawing move like paper pieces or bend like rubber, picked for you",
+    "Updates and Backup have their own pages, and the Update Log now shows what changed"
   ]
 }
