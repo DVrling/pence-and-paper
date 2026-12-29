@@ -1,12 +1,13 @@
 {
-  "code": 31,
-  "name": "2.3.2",
-  "file": "PenceAndPaper-2.3.2.apk",
-  "sha256": "6ccf71ac52dd9a9ff3c1d5557f34c454a1565d764a9e7fafdc996e1e44f3023a",
+  "code": 32,
+  "name": "2.3.3",
+  "file": "PenceAndPaper-2.3.3.apk",
+  "sha256": "380f919945aa715499f6531c611a59a2fb35faf866f9caddb8e597c6e7bdf518",
   "size": 888202,
   "notes": [
-    "Updating: when your phone gets stuck putting an update in, the app tries again by itself, without asking you twice",
-    "Code Log has its own button, next to Update Log",
-    "Updates and Backup moved to the bottom of the menu"
+    "Rigging: Joints Locked keeps bones attached. Tap it to pull them apart on purpose",
+    "Rigging: the button on the left now says what it does, Whole Limb or One Bone",
+    "Rigging: choose which end a bone attaches to, by starting on that circle or in Joined To",
+    "Rigging: Bone Transparency, from 0 to 95%"
   ]
 }
