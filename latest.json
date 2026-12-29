@@ -1,12 +1,17 @@
 {
-  "code": 33,
-  "name": "2.3.4",
-  "file": "PenceAndPaper-2.3.4.apk",
-  "sha256": "3af7e879c5aa853b6977ee42b71cdac0a49d56adad7498b122ebdff3c4fa3236",
-  "size": 892298,
+  "code": 34,
+  "name": "2.3.5",
+  "file": "PenceAndPaper-2.3.5.apk",
+  "sha256": "852ccd6e9dd784e76888700be29a9c01c4916bc5f71d96b87ec6de20a0dcc2cc",
+  "size": 896394,
   "notes": [
-    "Pixel: moving, resizing and nudging go square by square, so you see where the pixels land. Mini canvases line up with the big grid",
-    "Frame Animation: the stick pad is up high beside the bars, and the buttons slide to the edge when a tool has no bars",
-    "On a PC: Effects keeps its buttons together"
+    "Move every frame at once: All Frames, in the bar of Move and Transform",
+    "Select several layers in Frame and Smooth Animation: hold one, then tap more",
+    "Drag layers up and down in the timeline, or into the red bin",
+    "Rigging can open the layer list",
+    "Brush options show their default, and one tap brings it back",
+    "Clearer New Drawing, Duplicate to Next and Hold buttons",
+    "Duplicating keeps the Move tool",
+    "Ctrl+D duplicates, Ctrl+Shift+D deselects"
   ]
 }
