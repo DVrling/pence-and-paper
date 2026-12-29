@@ -1,13 +1,12 @@
 {
-  "code": 32,
-  "name": "2.3.3",
-  "file": "PenceAndPaper-2.3.3.apk",
-  "sha256": "380f919945aa715499f6531c611a59a2fb35faf866f9caddb8e597c6e7bdf518",
-  "size": 888202,
+  "code": 33,
+  "name": "2.3.4",
+  "file": "PenceAndPaper-2.3.4.apk",
+  "sha256": "3af7e879c5aa853b6977ee42b71cdac0a49d56adad7498b122ebdff3c4fa3236",
+  "size": 892298,
   "notes": [
-    "Rigging: Joints Locked keeps bones attached. Tap it to pull them apart on purpose",
-    "Rigging: the button on the left now says what it does, Whole Limb or One Bone",
-    "Rigging: choose which end a bone attaches to, by starting on that circle or in Joined To",
-    "Rigging: Bone Transparency, from 0 to 95%"
+    "Pixel: moving, resizing and nudging go square by square, so you see where the pixels land. Mini canvases line up with the big grid",
+    "Frame Animation: the stick pad is up high beside the bars, and the buttons slide to the edge when a tool has no bars",
+    "On a PC: Effects keeps its buttons together"
   ]
 }
