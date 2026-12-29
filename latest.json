@@ -1,17 +1,11 @@
 {
-  "code": 36,
-  "name": "2.3.7",
-  "file": "PenceAndPaper-2.3.7.apk",
-  "sha256": "3eb7ac526b300060628cd58ced69cc264c8070cee0b5eef79b89cc8d4e2cf2df",
+  "code": 37,
+  "name": "2.3.8",
+  "file": "PenceAndPaper-2.3.8.apk",
+  "sha256": "a11cde53cefbb64b2407f86fcae17bf638e4839b12c25ba58aa7a846d8fb0979",
   "size": 912778,
   "notes": [
-    "The color circle is now the fill color. The squares are what you draw with, and each has its own color",
-    "Undo and redo for colors, and Match the Circle for squares",
-    "Undo Line Smoothing: hold the brush undo button",
-    "Crop by Box or Draw, on the layer or the whole canvas",
-    "Move: touch anything on any layer to move it",
-    "Move and Transform have the floating menu, now with Delete, and a much shorter bar",
-    "Rigging is now Rig Animation: select several keys, a key for all bones, and paste onto the marker",
-    "On PC: hold to pick a color, and a bar at the bottom that keeps the buttons away from the taskbar"
+    "Sharp Pixels: pixel art you bring in stays crisp when it is resized or turned, and is found by itself",
+    "It can be switched on for any layer, in the dots menu of Move and Transform"
   ]
 }
