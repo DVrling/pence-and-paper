@@ -1,18 +1,17 @@
 {
-  "code": 35,
-  "name": "2.3.6",
-  "file": "PenceAndPaper-2.3.6.apk",
-  "sha256": "066d95f0271424978ec9311d3cac74d54916aca6a0a23d524ec49e60018992a4",
-  "size": 904586,
+  "code": 36,
+  "name": "2.3.7",
+  "file": "PenceAndPaper-2.3.7.apk",
+  "sha256": "3eb7ac526b300060628cd58ced69cc264c8070cee0b5eef79b89cc8d4e2cf2df",
+  "size": 912778,
   "notes": [
-    "Blank frames: tap any empty spot in the frame timeline, even past the end, and draw, paste or drag a drawing there",
-    "A layer now ends after its last drawing. Stay to the End in its menu keeps it showing",
-    "Copy and paste for drawings on the timeline: one, or all on a layer",
-    "Copy and paste with the Move and Transform tools",
-    "Save Now in the menu",
-    "On PC: bars, lists and menus scroll with the mouse wheel or by dragging",
-    "On PC: right click opens the app's own menus",
-    "Space plays and pauses, and keys no longer light up buttons",
-    "Fixed: menus could run off the bottom of the screen or close by themselves"
+    "The color circle is now the fill color. The squares are what you draw with, and each has its own color",
+    "Undo and redo for colors, and Match the Circle for squares",
+    "Undo Line Smoothing: hold the brush undo button",
+    "Crop by Box or Draw, on the layer or the whole canvas",
+    "Move: touch anything on any layer to move it",
+    "Move and Transform have the floating menu, now with Delete, and a much shorter bar",
+    "Rigging is now Rig Animation: select several keys, a key for all bones, and paste onto the marker",
+    "On PC: hold to pick a color, and a bar at the bottom that keeps the buttons away from the taskbar"
   ]
 }
