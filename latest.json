@@ -1,11 +1,12 @@
 {
-  "code": 30,
-  "name": "2.3.1",
-  "file": "PenceAndPaper-2.3.1.apk",
-  "sha256": "d4b9b1f11cc74a18fad6a2ff1481c9cc04e8a1827db74de4c27386af2c3ce9c9",
+  "code": 31,
+  "name": "2.3.2",
+  "file": "PenceAndPaper-2.3.2.apk",
+  "sha256": "6ccf71ac52dd9a9ff3c1d5557f34c454a1565d764a9e7fafdc996e1e44f3023a",
   "size": 888202,
   "notes": [
-    "Pixel: a switch that turns off brush smoothing, on from the start. It is in the menu behind the dots and when you make a new pixel canvas",
-    "Rigging: question circles in Assets explain what moves, and Automatic, Paper Piece and Bends"
+    "Updating: when your phone gets stuck putting an update in, the app tries again by itself, without asking you twice",
+    "Code Log has its own button, next to Update Log",
+    "Updates and Backup moved to the bottom of the menu"
   ]
 }
