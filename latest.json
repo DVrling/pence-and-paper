@@ -1,13 +1,11 @@
 {
-  "code": 29,
-  "name": "2.3",
-  "file": "PenceAndPaper-2.3.apk",
-  "sha256": "4b2b5042ef122016b0531adff86ad1112b552c8d1fef2bcc0f1804fd5433be8a",
+  "code": 30,
+  "name": "2.3.1",
+  "file": "PenceAndPaper-2.3.1.apk",
+  "sha256": "d4b9b1f11cc74a18fad6a2ff1481c9cc04e8a1827db74de4c27386af2c3ce9c9",
   "size": 888202,
   "notes": [
-    "New Rigging mode: put bones in your drawing and animate it with keys on a timeline",
-    "Ready-made skeletons and movements like walking, waving and jumping",
-    "Parts of a drawing move like paper pieces or bend like rubber, picked for you",
-    "Updates and Backup have their own pages, and the Update Log now shows what changed"
+    "Pixel: a switch that turns off brush smoothing, on from the start. It is in the menu behind the dots and when you make a new pixel canvas",
+    "Rigging: question circles in Assets explain what moves, and Automatic, Paper Piece and Bends"
   ]
 }
