@@ -1,17 +1,16 @@
 {
-  "code": 38,
-  "name": "2.4.0",
-  "file": "PenceAndPaper-2.4.0.apk",
-  "sha256": "3862310fce3dc4007c16498638e8eaef3a99955e05b2026d59f312fefc3206dd",
-  "size": 925066,
+  "code": 39,
+  "name": "2.5.0",
+  "file": "PenceAndPaper-2.5.0.apk",
+  "sha256": "be14325d6632ab5144f8f87f51a86c795b5a24473c44f23c8242b1c66a27486e",
+  "size": 953870,
   "notes": [
-    "Rig Animation is new: tap anything on the canvas and move, turn, resize, stretch or fade it, without bones",
-    "It now has two sides, Animate and Bones, and a start that shows you where to begin",
-    "Rig a Character is a guide of three short steps: choose the layers, pick a skeleton, put the dots on the joints",
-    "Moves: 17 ready ones for any object, like Slide, Drop, Spin, Shake and Fade",
-    "Attach an object to a bone or to another object, like a sword to a hand",
-    "Opacity can be animated, and the way an object goes is shown on the canvas",
-    "Keep Quality: making something small and then big again no longer blurs it (in the ⋯ menu of Move and Transform)",
-    "New icon for Rig Animation"
+    "New mode: Cleaning. Nothing changes on your layer until you press Apply",
+    "Background: removes it by itself, by the color you tap, from a green or blue screen, or the paper behind a drawing. Rub with Keep or Remove to correct it",
+    "Tidy: loose pieces, little holes, faint pixels, rough edges and dust",
+    "Shape: Roundify and nine others clean a cut-out up to a shape and fill in what is missing",
+    "Enhance: sharpness, noise, clarity, light and color",
+    "Size: make one image or the whole canvas bigger or smaller, for photos or for pixel art",
+    "Lower: make a picture worse on purpose, like an old phone or an old game"
   ]
 }
