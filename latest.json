@@ -1,15 +1,10 @@
 {
-  "code": 48,
-  "name": "2.13.0",
-  "file": "PenceAndPaper-2.13.0.apk",
-  "sha256": "664a498d23feceb2300a16524695c48133f4d1fbaf64450ed4821a93111b1361",
+  "code": 49,
+  "name": "2.13.1",
+  "file": "PenceAndPaper-2.13.1.apk",
+  "sha256": "b822d4b3305c0c08ab929edcd8f46267378704eb780c0fb72939ded5c837f980",
   "size": 1019737,
   "notes": [
-    "Keyframe menu: Match Speed. Put a sprite on another one, press it, and it goes on at the same speed",
-    "Shapes: the line looks of the Pen, and ends for the Line",
-    "Pass Through: the round icon shows when it should, and the menu says when only a part can pass",
-    "Clicking a highlighted keyframe closes its menu",
-    "Making the timeline smaller keeps the last rows in view and slides the top ones under",
-    "Wave and zigzag lines no longer tangle at corners"
+    "Rig Animation: a pass through key turns back into a normal one when it is not between two keys any more"
   ]
 }
