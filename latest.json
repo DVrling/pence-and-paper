@@ -1,15 +1,12 @@
 {
-  "code": 56,
-  "name": "2.18.0",
-  "file": "PenceAndPaper-2.18.0.apk",
-  "sha256": "88d9f4fa4e7eceb50bf494709cf32a5c8c6ca99b5c0a83c9097dc6e1a98856ab",
-  "size": 1044644,
+  "code": 57,
+  "name": "2.19.0",
+  "file": "PenceAndPaper-2.19.0.apk",
+  "sha256": "d9c0df769d70659ca5d669a64562fb501117579cec3aa357714bf51e8b480e54",
+  "size": 1048805,
   "notes": [
-    "Every speed plays exactly like its graph through pass through keys, so lowering a handle a little changes it only a little. In the settings under Playback you can go back to exact times",
-    "Pick several bones on the canvas: Ctrl or Shift and click, or hold one and tap more. Move, turn, scale, fade and depth work for all of them",
-    "An eye next to every bone in the timeline hides it while you work",
-    "Hold a bone in the timeline and drag it to move its row",
-    "View card: a snapping button with guide lines, and settings for its buttons",
-    "Playback area: the right button does nothing else until you let go"
+    "New key type: Touch, for something that is pushed, like a ball on pinball flippers. It is exactly there at exactly that moment, goes through without stopping, and after the last Touch key it launches at the speed it has and lands softly",
+    "The key menu is shorter: both select options are behind Select",
+    "Pass Through always follows the graph. For exact moments there is Touch, so the setting for it is gone again"
   ]
 }
