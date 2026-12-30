@@ -1,10 +1,12 @@
 {
-  "code": 58,
-  "name": "2.19.1",
-  "file": "PenceAndPaper-2.19.1.apk",
-  "sha256": "75210510ca2878e6a7f10f34a5e43c88750b32931806211fabc086133719b1bf",
+  "code": 59,
+  "name": "2.19.2",
+  "file": "PenceAndPaper-2.19.2.apk",
+  "sha256": "52d601e34557dff12694f2066e492fd52bb3f0ffe6defe4a24610c73b95be395",
   "size": 1048805,
   "notes": [
-    "Turning several bones: Mirror Turns in the ⋯ menu makes the others turn the opposite way. With Left and Right in the names, bones on the same side turn along"
+    "Keyframes: drag an empty spot of the timeline with the left mouse button to move around, no menu in the way",
+    "Picking keys of several bones lights every name and every bone, and the bone menu changes them all at once",
+    "The mouse wheel moves less, with its own setting for sideways, up and down, and zoom"
   ]
 }
