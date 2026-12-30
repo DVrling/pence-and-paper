@@ -1,12 +1,10 @@
 {
-  "code": 57,
-  "name": "2.19.0",
-  "file": "PenceAndPaper-2.19.0.apk",
-  "sha256": "d9c0df769d70659ca5d669a64562fb501117579cec3aa357714bf51e8b480e54",
+  "code": 58,
+  "name": "2.19.1",
+  "file": "PenceAndPaper-2.19.1.apk",
+  "sha256": "75210510ca2878e6a7f10f34a5e43c88750b32931806211fabc086133719b1bf",
   "size": 1048805,
   "notes": [
-    "New key type: Touch, for something that is pushed, like a ball on pinball flippers. It is exactly there at exactly that moment, goes through without stopping, and after the last Touch key it launches at the speed it has and lands softly",
-    "The key menu is shorter: both select options are behind Select",
-    "Pass Through always follows the graph. For exact moments there is Touch, so the setting for it is gone again"
+    "Turning several bones: Mirror Turns in the ⋯ menu makes the others turn the opposite way. With Left and Right in the names, bones on the same side turn along"
   ]
 }
