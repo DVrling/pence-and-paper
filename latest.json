@@ -1,12 +1,14 @@
 {
-  "code": 52,
-  "name": "2.15.0",
-  "file": "PenceAndPaper-2.15.0.apk",
-  "sha256": "011f59d8c1afb1af9ca9262041a892bb9e7e7791bbeb0ed0f9e58a12ef3aeca2",
-  "size": 1023901,
+  "code": 53,
+  "name": "2.16.0",
+  "file": "PenceAndPaper-2.16.0.apk",
+  "sha256": "5474de5ecef407dc8c255f80b3397ee7d563030f31d83d355123739e5da02ca3",
+  "size": 1032157,
   "notes": [
-    "Playback area: right click and drag in the time bar to pick a part that plays over and over. Pull its lines to change it, right click one to remove it. On a phone, hold the time bar",
-    "Alt and scroll now moves the animation timelines sideways, like Shift and scroll. Ctrl and scroll still zooms the rig timeline",
-    "Pass Through: the key has no speed of its own anymore, and Bounce and Overshoot go straight through it and only bounce at the end"
+    "View card under the bone menu: onion skin colors on and off, hide or see through a sprite, show only this sprite, hide the background or the bones. Only for looking, the timeline stays as it is",
+    "Match Speed: tap the first and the last key of the movement to match, nothing is guessed. Works with position, rotation and scale",
+    "Speed to Next only says Mixed when parts that really move have different speeds",
+    "The three onion skin colors can be switched in the settings of every animation mode",
+    "Speed graph: the cut button is gone, Match Speed does that now"
   ]
 }
