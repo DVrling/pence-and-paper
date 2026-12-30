@@ -1,10 +1,15 @@
 {
-  "code": 47,
-  "name": "2.12.1",
-  "file": "PenceAndPaper-2.12.1.apk",
-  "sha256": "95d3472b4c4c4670e4688a8922a54c4d253cd4d4832a01efb6d776893d2e440c",
-  "size": 1015641,
+  "code": 48,
+  "name": "2.13.0",
+  "file": "PenceAndPaper-2.13.0.apk",
+  "sha256": "664a498d23feceb2300a16524695c48133f4d1fbaf64450ed4821a93111b1361",
+  "size": 1019737,
   "notes": [
-    "Color settings: a lock between Outline and Fill makes them one color. The one you are on takes over"
+    "Keyframe menu: Match Speed. Put a sprite on another one, press it, and it goes on at the same speed",
+    "Shapes: the line looks of the Pen, and ends for the Line",
+    "Pass Through: the round icon shows when it should, and the menu says when only a part can pass",
+    "Clicking a highlighted keyframe closes its menu",
+    "Making the timeline smaller keeps the last rows in view and slides the top ones under",
+    "Wave and zigzag lines no longer tangle at corners"
   ]
 }
