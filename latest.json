@@ -1,14 +1,14 @@
 {
-  "code": 53,
-  "name": "2.16.0",
-  "file": "PenceAndPaper-2.16.0.apk",
-  "sha256": "5474de5ecef407dc8c255f80b3397ee7d563030f31d83d355123739e5da02ca3",
-  "size": 1032157,
+  "code": 54,
+  "name": "2.17.0",
+  "file": "PenceAndPaper-2.17.0.apk",
+  "sha256": "993cecd972ab12098bfb211e79e5adebc37ea12a94d9f009a928b1d452ac2a4c",
+  "size": 1036317,
   "notes": [
-    "View card under the bone menu: onion skin colors on and off, hide or see through a sprite, show only this sprite, hide the background or the bones. Only for looking, the timeline stays as it is",
-    "Match Speed: tap the first and the last key of the movement to match, nothing is guessed. Works with position, rotation and scale",
-    "Speed to Next only says Mixed when parts that really move have different speeds",
-    "The three onion skin colors can be switched in the settings of every animation mode",
-    "Speed graph: the cut button is gone, Match Speed does that now"
+    "Speed graph: hold its top to move the window, and a play button next to the magnet shows the movement on the canvas while you bend the curve",
+    "Speed graph: the two handles are numbered, 1 for the start and 2 for the end",
+    "Bounce and Overshoot play exactly like their graph, no matter how many pass through keys are on the way",
+    "Only This Sprite keeps the onion skin of that sprite",
+    "Playback area: no longer removes itself right after you draw it, much more see-through, and its lines sit where they belong"
   ]
 }
