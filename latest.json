@@ -1,14 +1,10 @@
 {
-  "code": 54,
-  "name": "2.17.0",
-  "file": "PenceAndPaper-2.17.0.apk",
-  "sha256": "993cecd972ab12098bfb211e79e5adebc37ea12a94d9f009a928b1d452ac2a4c",
+  "code": 55,
+  "name": "2.17.1",
+  "file": "PenceAndPaper-2.17.1.apk",
+  "sha256": "8459858e318496af3abc6e21a904076d29c3222b817da47260699b178f14f8d2",
   "size": 1036317,
   "notes": [
-    "Speed graph: hold its top to move the window, and a play button next to the magnet shows the movement on the canvas while you bend the curve",
-    "Speed graph: the two handles are numbered, 1 for the start and 2 for the end",
-    "Bounce and Overshoot play exactly like their graph, no matter how many pass through keys are on the way",
-    "Only This Sprite keeps the onion skin of that sprite",
-    "Playback area: no longer removes itself right after you draw it, much more see-through, and its lines sit where they belong"
+    "View card: Only This Bone shows just the bone you selected, and the others can't get in the way. Back to Normal sits in the top of the card"
   ]
 }
