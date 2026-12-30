@@ -1,12 +1,11 @@
 {
-  "code": 59,
-  "name": "2.19.2",
-  "file": "PenceAndPaper-2.19.2.apk",
-  "sha256": "52d601e34557dff12694f2066e492fd52bb3f0ffe6defe4a24610c73b95be395",
+  "code": 60,
+  "name": "2.19.3",
+  "file": "PenceAndPaper-2.19.3.apk",
+  "sha256": "6b389cfdf1fed323273e0f2acb34f104f687ac3539cd2f1ab5ceae79a2888383",
   "size": 1048805,
   "notes": [
-    "Keyframes: drag an empty spot of the timeline with the left mouse button to move around, no menu in the way",
-    "Picking keys of several bones lights every name and every bone, and the bone menu changes them all at once",
-    "The mouse wheel moves less, with its own setting for sideways, up and down, and zoom"
+    "Touch keys have their own mark in the timeline: a ball on a bar",
+    "Making an animation shorter keeps every key. The ones after the end turn gray, and you can still pick, move and change them"
   ]
 }
