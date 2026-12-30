@@ -1,10 +1,12 @@
 {
-  "code": 51,
-  "name": "2.14.1",
-  "file": "PenceAndPaper-2.14.1.apk",
-  "sha256": "b7917889f79f32900868df7efba38817f7a03c1954b4fb93044ca70a24c41f42",
-  "size": 1019737,
+  "code": 52,
+  "name": "2.15.0",
+  "file": "PenceAndPaper-2.15.0.apk",
+  "sha256": "011f59d8c1afb1af9ca9262041a892bb9e7e7791bbeb0ed0f9e58a12ef3aeca2",
+  "size": 1023901,
   "notes": [
-    "Speed graph: the magnet and the start and end button on top are plain on and off switches now, and one settings button under the graph has all their options"
+    "Playback area: right click and drag in the time bar to pick a part that plays over and over. Pull its lines to change it, right click one to remove it. On a phone, hold the time bar",
+    "Alt and scroll now moves the animation timelines sideways, like Shift and scroll. Ctrl and scroll still zooms the rig timeline",
+    "Pass Through: the key has no speed of its own anymore, and Bounce and Overshoot go straight through it and only bounce at the end"
   ]
 }
