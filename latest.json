@@ -1,15 +1,16 @@
 {
-  "code": 43,
-  "name": "2.9.0",
-  "file": "PenceAndPaper-2.9.0.apk",
-  "sha256": "241bf8b0885c986e589755743737282659ff7a4cc875ad12ef615af8640798b8",
-  "size": 978576,
+  "code": 44,
+  "name": "2.10.0",
+  "file": "PenceAndPaper-2.10.0.apk",
+  "sha256": "0535452b0004359aa375aeb3983c8438a239571be4a472f33ce6adb6d380c5f0",
+  "size": 990931,
   "notes": [
-    "Copying one part of a key (Transform, Rotation, Scale or Opacity) pastes only that part",
-    "Tap the names of the sections, one or several, and Add Key is only for those. Tap again to let go",
-    "Pass Through: a key that is only touched on the way, while the speed runs from the key before to the key after",
-    "Depth: a new section that moves a drawing in front of or behind other layers",
-    "The asset sheet is wider: columns from the top down, scrolled sideways",
-    "Fixed: held upright, the bar on the left lay over the timeline"
+    "Cleaning: new tool Sprites takes a sprite sheet apart into layers, frames or PNG files",
+    "Cleaning: Roundify and the other shapes find the thing in a picture that still has its background, and have a Strength",
+    "Cleaning: short menus, new icons and clearer names: Cut Out, Sweep, Reshape, Restore, Resize, Degrade, Sprites",
+    "Something copied in the app and something copied outside: you choose which one gets pasted",
+    "Copy to New Layer keeps you on your layer. Menu, Controls has a setting for it",
+    "No text on a new drawing",
+    "Sideways, the settings of Effects and Cleaning stand beside the drawing"
   ]
 }
