@@ -1,10 +1,10 @@
 {
-  "code": 50,
-  "name": "2.14.0",
-  "file": "PenceAndPaper-2.14.0.apk",
-  "sha256": "e9e62ed20c0058421b7d7470ef347a1df8e6408df5e9cc72711b466d127aff95",
+  "code": 51,
+  "name": "2.14.1",
+  "file": "PenceAndPaper-2.14.1.apk",
+  "sha256": "b7917889f79f32900868df7efba38817f7a03c1954b4fb93044ca70a24c41f42",
   "size": 1019737,
   "notes": [
-    "Rig onion skin: the last true keyframe in dark blue and the next one in light blue, with its own switch"
+    "Speed graph: the magnet and the start and end button on top are plain on and off switches now, and one settings button under the graph has all their options"
   ]
 }
