@@ -1,17 +1,15 @@
 {
-  "code": 45,
-  "name": "2.11.0",
-  "file": "PenceAndPaper-2.11.0.apk",
-  "sha256": "bd0ce33500e2da7bb7ef8642077649af0888186263ad0b561f28efaad2765488",
-  "size": 1003286,
+  "code": 46,
+  "name": "2.12.0",
+  "file": "PenceAndPaper-2.12.0.apk",
+  "sha256": "9b2f6d3fdcd63326989da7be4ce3e1a42a8bb5f67afca1164310a617df30e7f0",
+  "size": 1015641,
   "notes": [
-    "Pen: 8 line looks and 10 kinds of ends, with their own sizes",
-    "Pen: snapping to points, layers, angles or a grid, with its own on and off switch",
-    "New button above the stick pad: Paste from the app or from outside. Hold and slide to switch, tap for its settings",
-    "Copy Externally: puts a layer, a selection or what the Move tool holds on your clipboard, for other apps",
-    "Cut to New Layer and Duplicate to New Layer, for selections and in the Move and Transform tools",
-    "Rig Animation: Layers is first and opens first, pasting keys no longer opens rows, and a cleaner version of the older icon",
-    "Roundify: finds the shape when there is an empty border around it, and a new Clean Edge slider",
-    "The column with the sliders has the same space above and below"
+    "Speed graph: undo and redo, zoom in and out, snapping, and Bounce and Hold to start from",
+    "Speed graph: the start and end points can be moved, with a reset for each",
+    "Speed graph: cut it at a moment and copy the rest, so another sprite goes on at the same speed. Also in Smooth Animation",
+    "Keyframe menu: Stretch and Push, with handles on the timeline",
+    "The bar for chosen bones and keys always stays below the timeline",
+    "A second right click closes the keyframe menu"
   ]
 }
