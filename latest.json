@@ -1,19 +1,15 @@
 {
-  "code": 41,
-  "name": "2.7.0",
-  "file": "PenceAndPaper-2.7.0.apk",
-  "sha256": "cf023cb42d44d4693df322e46f86a0ac21219a95ec251fc622601e49d7168d1a",
-  "size": 970319,
+  "code": 42,
+  "name": "2.8.0",
+  "file": "PenceAndPaper-2.8.0.apk",
+  "sha256": "3063333decd0d2519211ca8c232bb1ed38d4d30ff2bd36334b39f4613eeb46fd",
+  "size": 974480,
   "notes": [
-    "Rig Animation is only bones now: no start screen and no separate object mode",
-    "A bone you draw by itself stays by itself. Start on a dot to build onto a bone. It also takes the drawing under it along",
-    "The bar is on the left where the sliders are, and the timeline can lie over it",
-    "The asset sheet has its button under the timeline on the right, and a size setting in the animation settings",
-    "Lights show what is on stage",
-    "Hide a layer and its bones go too. On the asset sheet it is gray with an eye to bring it back",
-    "The speed curve menu is rebuilt: handles are easy to grab and the ball runs the whole way",
-    "Sideways is only a suggestion now, and Controls has a setting for horizontal: follow the phone, never or always",
-    "Menus no longer get cut off when the phone is sideways",
-    "New icon for Rig Animation"
+    "Onion skin in Rig Animation, with the same settings as Frame Animation, and also by keys or by frames",
+    "Smooth Animation has it too, off until you turn it on",
+    "Mark a layer or asset as Background and it stays out of the onion skin",
+    "Copy and paste a custom speed curve, also between Rig and Smooth Animation",
+    "Fixed: sideways, the timeline lay over the Rig Animation settings",
+    "Fixed: sideways, side buttons could lie on the timeline or go off the screen"
   ]
 }
