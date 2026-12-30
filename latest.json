@@ -1,16 +1,17 @@
 {
-  "code": 44,
-  "name": "2.10.0",
-  "file": "PenceAndPaper-2.10.0.apk",
-  "sha256": "0535452b0004359aa375aeb3983c8438a239571be4a472f33ce6adb6d380c5f0",
-  "size": 990931,
+  "code": 45,
+  "name": "2.11.0",
+  "file": "PenceAndPaper-2.11.0.apk",
+  "sha256": "bd0ce33500e2da7bb7ef8642077649af0888186263ad0b561f28efaad2765488",
+  "size": 1003286,
   "notes": [
-    "Cleaning: new tool Sprites takes a sprite sheet apart into layers, frames or PNG files",
-    "Cleaning: Roundify and the other shapes find the thing in a picture that still has its background, and have a Strength",
-    "Cleaning: short menus, new icons and clearer names: Cut Out, Sweep, Reshape, Restore, Resize, Degrade, Sprites",
-    "Something copied in the app and something copied outside: you choose which one gets pasted",
-    "Copy to New Layer keeps you on your layer. Menu, Controls has a setting for it",
-    "No text on a new drawing",
-    "Sideways, the settings of Effects and Cleaning stand beside the drawing"
+    "Pen: 8 line looks and 10 kinds of ends, with their own sizes",
+    "Pen: snapping to points, layers, angles or a grid, with its own on and off switch",
+    "New button above the stick pad: Paste from the app or from outside. Hold and slide to switch, tap for its settings",
+    "Copy Externally: puts a layer, a selection or what the Move tool holds on your clipboard, for other apps",
+    "Cut to New Layer and Duplicate to New Layer, for selections and in the Move and Transform tools",
+    "Rig Animation: Layers is first and opens first, pasting keys no longer opens rows, and a cleaner version of the older icon",
+    "Roundify: finds the shape when there is an empty border around it, and a new Clean Edge slider",
+    "The column with the sliders has the same space above and below"
   ]
 }
