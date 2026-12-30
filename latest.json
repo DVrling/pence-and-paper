@@ -1,11 +1,13 @@
 {
-  "code": 60,
-  "name": "2.19.3",
-  "file": "PenceAndPaper-2.19.3.apk",
-  "sha256": "6b389cfdf1fed323273e0f2acb34f104f687ac3539cd2f1ab5ceae79a2888383",
-  "size": 1048805,
+  "code": 61,
+  "name": "2.20.0",
+  "file": "PenceAndPaper-2.20.0.apk",
+  "sha256": "294027feed1c3e3e5a660a6191b8a2f77b46040784a9034ade4314b4c8cbc3ec",
+  "size": 1061156,
   "notes": [
-    "Touch keys have their own mark in the timeline: a ball on a bar",
-    "Making an animation shorter keeps every key. The ones after the end turn gray, and you can still pick, move and change them"
+    "Camera, a new button above Pose: move, turn and zoom cameras on their own timeline, with all the key tools",
+    "Backgrounds can move too, repeat or stretch past the canvas, and go along with the camera by distance",
+    "Look through the camera, let it follow a bone, shake it, and choose what lies outside the canvas",
+    "Touch keys are a plain square now"
   ]
 }
