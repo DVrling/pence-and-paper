@@ -1,10 +1,10 @@
 {
-  "code": 49,
-  "name": "2.13.1",
-  "file": "PenceAndPaper-2.13.1.apk",
-  "sha256": "b822d4b3305c0c08ab929edcd8f46267378704eb780c0fb72939ded5c837f980",
+  "code": 50,
+  "name": "2.14.0",
+  "file": "PenceAndPaper-2.14.0.apk",
+  "sha256": "e9e62ed20c0058421b7d7470ef347a1df8e6408df5e9cc72711b466d127aff95",
   "size": 1019737,
   "notes": [
-    "Rig Animation: a pass through key turns back into a normal one when it is not between two keys any more"
+    "Rig onion skin: the last true keyframe in dark blue and the next one in light blue, with its own switch"
   ]
 }
