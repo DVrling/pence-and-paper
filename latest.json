@@ -1,15 +1,15 @@
 {
-  "code": 42,
-  "name": "2.8.0",
-  "file": "PenceAndPaper-2.8.0.apk",
-  "sha256": "3063333decd0d2519211ca8c232bb1ed38d4d30ff2bd36334b39f4613eeb46fd",
-  "size": 974480,
+  "code": 43,
+  "name": "2.9.0",
+  "file": "PenceAndPaper-2.9.0.apk",
+  "sha256": "241bf8b0885c986e589755743737282659ff7a4cc875ad12ef615af8640798b8",
+  "size": 978576,
   "notes": [
-    "Onion skin in Rig Animation, with the same settings as Frame Animation, and also by keys or by frames",
-    "Smooth Animation has it too, off until you turn it on",
-    "Mark a layer or asset as Background and it stays out of the onion skin",
-    "Copy and paste a custom speed curve, also between Rig and Smooth Animation",
-    "Fixed: sideways, the timeline lay over the Rig Animation settings",
-    "Fixed: sideways, side buttons could lie on the timeline or go off the screen"
+    "Copying one part of a key (Transform, Rotation, Scale or Opacity) pastes only that part",
+    "Tap the names of the sections, one or several, and Add Key is only for those. Tap again to let go",
+    "Pass Through: a key that is only touched on the way, while the speed runs from the key before to the key after",
+    "Depth: a new section that moves a drawing in front of or behind other layers",
+    "The asset sheet is wider: columns from the top down, scrolled sideways",
+    "Fixed: held upright, the bar on the left lay over the timeline"
   ]
 }
