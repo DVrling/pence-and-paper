@@ -1,10 +1,15 @@
 {
-  "code": 55,
-  "name": "2.17.1",
-  "file": "PenceAndPaper-2.17.1.apk",
-  "sha256": "8459858e318496af3abc6e21a904076d29c3222b817da47260699b178f14f8d2",
-  "size": 1036317,
+  "code": 56,
+  "name": "2.18.0",
+  "file": "PenceAndPaper-2.18.0.apk",
+  "sha256": "88d9f4fa4e7eceb50bf494709cf32a5c8c6ca99b5c0a83c9097dc6e1a98856ab",
+  "size": 1044644,
   "notes": [
-    "View card: Only This Bone shows just the bone you selected, and the others can't get in the way. Back to Normal sits in the top of the card"
+    "Every speed plays exactly like its graph through pass through keys, so lowering a handle a little changes it only a little. In the settings under Playback you can go back to exact times",
+    "Pick several bones on the canvas: Ctrl or Shift and click, or hold one and tap more. Move, turn, scale, fade and depth work for all of them",
+    "An eye next to every bone in the timeline hides it while you work",
+    "Hold a bone in the timeline and drag it to move its row",
+    "View card: a snapping button with guide lines, and settings for its buttons",
+    "Playback area: the right button does nothing else until you let go"
   ]
 }
