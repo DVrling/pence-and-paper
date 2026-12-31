@@ -1,13 +1,18 @@
 {
-  "code": 64,
-  "name": "2.23.0",
-  "file": "PenceAndPaper-2.23.0.apk",
-  "sha256": "38bc67730c7c413cae5d47831b91c0adfcfe17cb3a4a6e022de10494bc492951",
-  "size": 1085861,
+  "code": 65,
+  "name": "2.24.0",
+  "file": "PenceAndPaper-2.24.0.apk",
+  "sha256": "fcddb46865f1c94bea2c472f3ae3372a4080a62d572e123712ad74ce3cf2bc86",
+  "size": 1102375,
   "notes": [
-    "References: hold the Picker button and slide onto Reference. Make one from an image, a layer or a section of the canvas",
-    "A reference floats over the whole app: drag it to move it, drag a corner to resize it, pinch or scroll to look closer",
-    "Pick colors from a reference, flip it, make it gray or see-through, or lock it and draw through it",
-    "The paste button has a bigger icon and no gear"
+    "References: rounded corners, and push one off the side of the screen to turn it into a bar. They are saved in backups, project files and copies now",
+    "Sliders: while holding one, pull down to go slower, or slide well up to move in steps",
+    "Rig Animation: Effects can change over time. Tap Effects under a bone, move the line and change something",
+    "Rig Animation: choose which attributes show in the timeline, and lock the ones that should not change",
+    "New effect: Backdrop, a see-through shape behind a layer. Color effects have colored bars",
+    "Layer previews show effects and follow your view, both can be turned off in Settings, Layers",
+    "Rig Animation stays sideways when you come back to the app, and opens on the tool you used last",
+    "Phone: smaller tool buttons in modes with many tools, and swipes from the edge of the screen do nothing in the app",
+    "Smooth Animation is gone"
   ]
 }
