@@ -1,17 +1,10 @@
 {
-  "code": 66,
-  "name": "2.25.0",
-  "file": "PenceAndPaper-2.25.0.apk",
-  "sha256": "49c8bac7cc990bddb79d5e8efa70fea89b48b1a378ba8dd5e91b088e4482274c",
+  "code": 67,
+  "name": "2.25.1",
+  "file": "PenceAndPaper-2.25.1.apk",
+  "sha256": "7db5696964ed12acc323cd58a692b4f499f89139899226defdedda9f7ca3e574",
   "size": 1151778,
   "notes": [
-    "New 3D mode: build with ready shapes, generate new ones, draw your own, or turn words and layers into 3D. Bend, combine and cut them",
-    "Put a layer or an image on any shape. See-through backgrounds stay see-through",
-    "Put a 3D model on the canvas and turn it in Rig Animation with the new 3D Turn row",
-    "Bones that hang together are one group in the timeline that opens and closes",
-    "Slide the names in the timeline aside to see more of the keys. Tap the handle to close or open them",
-    "Phone on its side: the left bar in Rig Animation scrolls and the View buttons are back, panels use the whole height, and windows keep their buttons in sight",
-    "Sliders: no vibration and no bubble while you go slower or in steps",
-    "Computer: the [ and ] keys change the brush size again"
+    "Zooming no longer sets off undo. Two or three fingers only count as a tap when they land together, stay still and lift again"
   ]
 }
