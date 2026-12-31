@@ -1,18 +1,17 @@
 {
-  "code": 65,
-  "name": "2.24.0",
-  "file": "PenceAndPaper-2.24.0.apk",
-  "sha256": "fcddb46865f1c94bea2c472f3ae3372a4080a62d572e123712ad74ce3cf2bc86",
-  "size": 1102375,
+  "code": 66,
+  "name": "2.25.0",
+  "file": "PenceAndPaper-2.25.0.apk",
+  "sha256": "49c8bac7cc990bddb79d5e8efa70fea89b48b1a378ba8dd5e91b088e4482274c",
+  "size": 1151778,
   "notes": [
-    "References: rounded corners, and push one off the side of the screen to turn it into a bar. They are saved in backups, project files and copies now",
-    "Sliders: while holding one, pull down to go slower, or slide well up to move in steps",
-    "Rig Animation: Effects can change over time. Tap Effects under a bone, move the line and change something",
-    "Rig Animation: choose which attributes show in the timeline, and lock the ones that should not change",
-    "New effect: Backdrop, a see-through shape behind a layer. Color effects have colored bars",
-    "Layer previews show effects and follow your view, both can be turned off in Settings, Layers",
-    "Rig Animation stays sideways when you come back to the app, and opens on the tool you used last",
-    "Phone: smaller tool buttons in modes with many tools, and swipes from the edge of the screen do nothing in the app",
-    "Smooth Animation is gone"
+    "New 3D mode: build with ready shapes, generate new ones, draw your own, or turn words and layers into 3D. Bend, combine and cut them",
+    "Put a layer or an image on any shape. See-through backgrounds stay see-through",
+    "Put a 3D model on the canvas and turn it in Rig Animation with the new 3D Turn row",
+    "Bones that hang together are one group in the timeline that opens and closes",
+    "Slide the names in the timeline aside to see more of the keys. Tap the handle to close or open them",
+    "Phone on its side: the left bar in Rig Animation scrolls and the View buttons are back, panels use the whole height, and windows keep their buttons in sight",
+    "Sliders: no vibration and no bubble while you go slower or in steps",
+    "Computer: the [ and ] keys change the brush size again"
   ]
 }
