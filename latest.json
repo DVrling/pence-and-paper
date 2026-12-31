@@ -1,16 +1,13 @@
 {
-  "code": 63,
-  "name": "2.22.0",
-  "file": "PenceAndPaper-2.22.0.apk",
-  "sha256": "db0e7f22338ff3d5a35eb12d760929e25f76b1801ae9df87b4cd2a5c3fc5d2d2",
-  "size": 1077606,
+  "code": 64,
+  "name": "2.23.0",
+  "file": "PenceAndPaper-2.23.0.apk",
+  "sha256": "38bc67730c7c413cae5d47831b91c0adfcfe17cb3a4a6e022de10494bc492951",
+  "size": 1085861,
   "notes": [
-    "The color circle is always the color of the square you are on. Turn on Circle Stands Alone in the color wheel to give it its own",
-    "Drag the color circle or a color square onto the canvas to fill there",
-    "Color wheel: copy and paste buttons, colored slider bars, and the color shown on top",
-    "Picker: a zoomed view inside the circle, and it goes to a square that already has that color",
-    "Every slider in Draw has a way back to its default",
-    "Older menus cleaned up, bigger side sliders when the phone is sideways, and highlights no longer jump or look cut",
-    "The phone does not turn during the loading screen any more, and it asks again after a fresh start"
+    "References: hold the Picker button and slide onto Reference. Make one from an image, a layer or a section of the canvas",
+    "A reference floats over the whole app: drag it to move it, drag a corner to resize it, pinch or scroll to look closer",
+    "Pick colors from a reference, flip it, make it gray or see-through, or lock it and draw through it",
+    "The paste button has a bigger icon and no gear"
   ]
 }
