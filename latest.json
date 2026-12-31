@@ -1,14 +1,16 @@
 {
-  "code": 62,
-  "name": "2.21.0",
-  "file": "PenceAndPaper-2.21.0.apk",
-  "sha256": "2ed53f4e18760c3c934bbd1e7bc83ecd3834c88ff5e89087843cdbeefb62ce8a",
-  "size": 1069414,
+  "code": 63,
+  "name": "2.22.0",
+  "file": "PenceAndPaper-2.22.0.apk",
+  "sha256": "db0e7f22338ff3d5a35eb12d760929e25f76b1801ae9df87b4cd2a5c3fc5d2d2",
+  "size": 1077606,
   "notes": [
-    "Camera: a picked camera always moves when you drag, and its frame has a lock so it keeps its size",
-    "Several cameras, one active at a time: tap the camera in front of its name to switch from the line on",
-    "New tools under the camera's bar: drag the camera or the scene, snapping, thirds, safe area and more",
-    "Nothing is cut off around the camera any more, only shaded dark",
-    "Export, inside the Camera button: choose the size and place the picture, exactly as it will be saved"
+    "The color circle is always the color of the square you are on. Turn on Circle Stands Alone in the color wheel to give it its own",
+    "Drag the color circle or a color square onto the canvas to fill there",
+    "Color wheel: copy and paste buttons, colored slider bars, and the color shown on top",
+    "Picker: a zoomed view inside the circle, and it goes to a square that already has that color",
+    "Every slider in Draw has a way back to its default",
+    "Older menus cleaned up, bigger side sliders when the phone is sideways, and highlights no longer jump or look cut",
+    "The phone does not turn during the loading screen any more, and it asks again after a fresh start"
   ]
 }
