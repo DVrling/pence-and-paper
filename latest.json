@@ -1,15 +1,13 @@
 {
-  "code": 68,
-  "name": "2.26.0",
-  "file": "PenceAndPaper-2.26.0.apk",
-  "sha256": "24b09a0c40703ff959bb45863d57e28431068c7abaf5039bcfdda3fae9a4c522",
-  "size": 1168226,
+  "code": 69,
+  "name": "2.27.0",
+  "file": "PenceAndPaper-2.27.0.apk",
+  "sha256": "acb045ea5896f06fb827519caf3c4899093a212f20a179d8126c0fecf348c60f",
+  "size": 1176484,
   "notes": [
-    "Magnifying glass: open the main menu, tap it next to the x, and drag it over anything to read what it does",
-    "Menus on the phone have an x",
-    "Rig Animation: the menu on the left and the buttons no longer jump while you pull the timeline",
-    "Names in the timeline: when you slide them shut, the name goes first and the light bulb stays",
-    "3D is faster while you move things",
-    "Thick layers in 3D have no more gaps at their edge"
+    "Pose in 3D: a bone with a 3D model has a new button that shows your canvas standing in 3D, with the model in front of it, in it or behind it",
+    "Move, turn and resize the model there in every direction. All of it becomes keys. The old 3D Turn menu is gone",
+    "Tapping Transform, Rotation, Scale or 3D of such a bone in the timeline opens it too",
+    "The View menu there has: the normal canvas, from the front, from the side, see-through canvas, shadow, distance line and settings"
   ]
 }
