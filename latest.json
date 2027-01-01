@@ -1,10 +1,15 @@
 {
-  "code": 67,
-  "name": "2.25.1",
-  "file": "PenceAndPaper-2.25.1.apk",
-  "sha256": "7db5696964ed12acc323cd58a692b4f499f89139899226defdedda9f7ca3e574",
-  "size": 1151778,
+  "code": 68,
+  "name": "2.26.0",
+  "file": "PenceAndPaper-2.26.0.apk",
+  "sha256": "24b09a0c40703ff959bb45863d57e28431068c7abaf5039bcfdda3fae9a4c522",
+  "size": 1168226,
   "notes": [
-    "Zooming no longer sets off undo. Two or three fingers only count as a tap when they land together, stay still and lift again"
+    "Magnifying glass: open the main menu, tap it next to the x, and drag it over anything to read what it does",
+    "Menus on the phone have an x",
+    "Rig Animation: the menu on the left and the buttons no longer jump while you pull the timeline",
+    "Names in the timeline: when you slide them shut, the name goes first and the light bulb stays",
+    "3D is faster while you move things",
+    "Thick layers in 3D have no more gaps at their edge"
   ]
 }
