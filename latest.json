@@ -1,14 +1,15 @@
 {
-  "code": 70,
-  "name": "2.28.0",
-  "file": "PenceAndPaper-2.28.0.apk",
-  "sha256": "7046e08870469af342d39bb1c9290c7dc6b6fdaf7026861bf945e4fd4f1ca166",
-  "size": 1180580,
+  "code": 71,
+  "name": "2.29.0",
+  "file": "PenceAndPaper-2.29.0.apk",
+  "sha256": "c1090d1342a64fe179b476dc6b1328a03cb75b2eda0152d04ab28553c285dc20",
+  "size": 1180644,
   "notes": [
-    "New switch in Rig Animation, View Settings: Closer Looks Bigger. Turned off, a 3D model keeps its size however close it is",
-    "Fixed: the Crop tool could crash when something else ended it, like pasting or changing the mode",
-    "Fixed: Pose in 3D stayed empty after the phone had dropped the graphics",
-    "Fixed in a browser: swiping in the timeline could leave the page",
-    "The magnifying glass explains more buttons"
+    "Fixed: undoing a move, transform or layer crop now brings back every pixel, also the faintest edge",
+    "Fixed: What to Crop in the Crop tool did not open",
+    "Fixed: on a sideways phone, holding the onion skin button for its settings could also switch it off. The same for every button you hold",
+    "Backup page: the titles are readable again",
+    "Small menus: longer texts no longer touch or get cut off",
+    "Inside: the app now runs on shared core functions, which makes it cleaner and easier to keep working"
   ]
 }
